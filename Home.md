@@ -12,3 +12,6 @@ data is allined properly because data is seperated with ; .so we have to use "se
 
 pd.read_csv("bank.csv",sep=";")
 
+<img width="736" alt="image" src="https://user-images.githubusercontent.com/92418808/227749393-ef5dc1e9-a035-4b45-9a6c-94179470dbcc.png">
+
+
